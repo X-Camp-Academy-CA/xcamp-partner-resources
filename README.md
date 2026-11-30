@@ -11,6 +11,7 @@ Your site is live at
 | Contest | UTM source | URL |
 |---|---|---|
 | CALICO Fall 2026 | `calico` | [open](https://x-camp-academy-ca.github.io/xcamp-partner-resources/xcamp-winner-letter-2026-calico.html) |
+| MACSO 2026 | `macso` | [open](https://x-camp-academy-ca.github.io/xcamp-partner-resources/xcamp-winner-letter-2026-macso.html) |
 | GPL 2026 | `gpl` | [open](https://x-camp-academy-ca.github.io/xcamp-partner-resources/xcamp-winner-letter-2026-gpl.html) |
 | HPI 2026 | `hpi` | [open](https://x-camp-academy-ca.github.io/xcamp-partner-resources/xcamp-winner-letter-2026-hpi.html) |
 | LIT 2026 | none — see below | [open](https://x-camp-academy-ca.github.io/xcamp-partner-resources/xcamp-winner-letter-2026-lit.html) |
@@ -26,7 +27,7 @@ The October 2026 update page is the new version of the letter. It replaces the o
 `XCamp_Winner_Letter.html` (see open problem 4). It has the Google Analytics tag and the
 UTM source `202610update` on all 19 links.
 
-**We're Hiring section (added Nov 29, 2026).** The CALICO, TACO, TeamsCode, GPL and
+**We're Hiring section (added Nov 29, 2026).** The CALICO, MACSO, TACO, TeamsCode, GPL and
 October 2026 update pages have a "We're Hiring" section just before the final call to
 action. It invites winners to apply as a TA or teacher on the Join Us page
 (`https://x-camp.academy/about-us/join-us?utm_source={partner}`). TA requirement (from HR):
